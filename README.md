@@ -1,4 +1,3 @@
-
 # LeanMind
 
 Less Tokens. Same Intelligence.
