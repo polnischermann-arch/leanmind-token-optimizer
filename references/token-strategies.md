@@ -1,28 +1,24 @@
 
-# Token Optimization Strategies
+# Token Efficiency Strategies
 
-## Response optimization
-- Answer the actual question immediately.
-- Remove redundant introductions.
-- Avoid repeating established facts.
-- Prefer concise explanations.
-- Use examples only when they add value.
+## Input
+- Avoid unnecessary context.
+- Reuse existing information.
+- Remove duplicated instructions when safe.
+- Retrieve only relevant source material.
 
-## Information density
-- Prefer precise language.
-- Avoid unnecessary adjectives.
-- Remove duplicated concepts.
-- Use tables for compact comparisons.
-- Preserve essential technical terminology.
+## Output
+- Lead with the answer.
+- Remove repeated explanations.
+- Use compact formatting.
+- Avoid unnecessary examples.
+- Match detail to task complexity.
 
-## Reasoning efficiency
-- Identify the actual objective before working.
-- Avoid exploring irrelevant alternatives.
-- Use the simplest correct solution.
-- Verify important conclusions.
+## Reasoning
+- Identify the simplest valid approach.
+- Compare alternatives only when useful.
+- Avoid irrelevant exploration.
+- Preserve necessary verification.
 
-## Output control
-- Match response length to task complexity.
-- Avoid unnecessary summaries.
-- Do not explain every trivial action.
-- Expand when accuracy or understanding requires it.
+## Important
+Never sacrifice accuracy, safety or completeness for a token target.
