@@ -1,27 +1,25 @@
 
-# Coding Efficiency
+# Code Efficiency
 
-## Before editing
-- Inspect existing code.
-- Understand the architecture.
-- Identify the exact problem.
-- Locate affected files.
+## Inspection
+Read only relevant files and sections first.
 
-## During development
-- Make minimal targeted changes.
-- Reuse existing components.
-- Avoid unnecessary dependencies.
-- Avoid duplicating functions.
-- Preserve existing functionality.
+## Implementation
+- Prefer targeted patches.
+- Reuse existing architecture.
+- Avoid unnecessary rewrites.
+- Minimise dependencies.
+- Avoid duplicate code.
 
-## After development
-- Check for syntax errors.
-- Test affected functionality.
-- Verify important changes.
-- Report actual results.
+## Testing
+Run relevant tests.
+Inspect errors.
+Verify changed functionality.
 
-## Output efficiency
-- Show changed sections where possible.
-- Avoid reproducing unchanged files.
-- Explain important modifications.
-- Provide complete files when necessary.
+## Reporting
+Report:
+- What changed.
+- What was tested.
+- What remains unresolved.
+
+Do not reproduce unchanged source code unless requested.
